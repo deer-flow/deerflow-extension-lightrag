@@ -23,3 +23,6 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP"]
+
+[dependency-groups]
+live = ["deerflow-extension-weknora==0.1.1"]
